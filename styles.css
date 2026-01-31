@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ede9e9;
+    border-radius: 15px;
+    gap: 30px;
+}
+
+.contenedor{
+    background-color: rgba(255, 254, 254, 0.518); 
+    border-radius: 8px;
+    padding: 25px;
+    display:  flex;
+    flex-direction: column;
+    gap: 10px;
+    width:  500px;
+    box-shadow: 0 4px 8px rgba(250, 249, 249, 0.1);
+}
+.contenedor button{
+    background-color: rgba(0, 0, 255, 0.625);
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.oscuro{
+    background-color: #121212;
+    color: rgb(244, 242, 242);
+}
